@@ -33,8 +33,9 @@ const translations = {
       toLabel: 'В:',
       resultLabel: 'Итого:',
     },
-    places: { title: 'Полезные места', subtitle: 'Отели, обмен, клиники, рынки и заведения для отдыха.', google: 'Яндекс Карты', taxi: 'Яндекс Go', location: 'Адрес' },
-    favorites: { title: 'Избранное и план поездки', subtitle: 'Сохраняй места и собирай короткий маршрут на день.', empty: 'Пока нет сохранённых мест', emptyHint: 'Нажми ❤️ на любом месте, чтобы собрать маршрут.', ready: 'Сохранено', show: 'Показать избранное', clear: 'Очистить', planTitle: 'Короткий маршрут', stepLabel: 'Шаг' },
+    places: { title: 'Полезные места', subtitle: 'Отели, обмен, клиники, рынки и заведения для отдыха.', google: 'Яндекс Карты', taxi: 'Яндекс Go', location: 'Адрес', nearby: 'Места рядом', locate: 'Найти рядом со мной', locating: 'Определяем местоположение…', locationDenied: 'Не удалось получить геолокацию. Разреши доступ к местоположению в браузере.', distance: 'отсюда', noCoordinates: 'Для этой категории пока нет координат.' },
+    favorites: { title: 'Избранное и план поездки', subtitle: 'Сохраняй места и собирай короткий маршрут на день.', empty: 'Пока нет сохранённых мест', emptyHint: 'Нажми ❤️ на любом месте, чтобы собрать маршрут.', ready: 'Сохранено', show: 'Показать избранное', clear: 'Очистить', planTitle: 'Короткий маршрут', stepLabel: 'Шаг', synced: 'Синхронизировано с Telegram' },
+    reviews: { button: 'Оставить отзыв', title: 'Твой отзыв', placeholder: 'Что понравилось или что улучшить?', send: 'Сохранить отзыв', saved: 'Отзыв сохранён на этом устройстве', rating: 'Оценка' },
     mustVisit: { title: 'Что стоит посетить', subtitle: 'Лучшие точки Ташкента для прогулок, шопинга и впечатлений.' },
     routes: { title: 'Маршруты', subtitle: 'Готовые варианты для дня и вечера.' },
     download: { pre: 'Скоро в вашем телефоне', title: 'Откройте приложение и получите маршрут, который делает поездку проще и ярче.', text: 'Мы создаём продукт для тех, кто хочет увидеть больше, не тратя время на хаотичный поиск.' },
@@ -121,8 +122,9 @@ const translations = {
       toLabel: 'To:',
       resultLabel: 'Result:',
     },
-    places: { title: 'Useful places', subtitle: 'Hotels, exchange, clinics, markets and places to relax.', google: 'Yandex Maps', taxi: 'Yandex Go', location: 'Address' },
-    favorites: { title: 'Saved places & trip plan', subtitle: 'Save places you like and build a quick day plan.', empty: 'No saved places yet', emptyHint: 'Tap ❤️ on any place to start building your route.', ready: 'Saved', show: 'Show favorites', clear: 'Clear', planTitle: 'Quick route', stepLabel: 'Step' },
+    places: { title: 'Useful places', subtitle: 'Hotels, exchange, clinics, markets and places to relax.', google: 'Yandex Maps', taxi: 'Yandex Go', location: 'Address', nearby: 'Nearby places', locate: 'Find near me', locating: 'Finding your location…', locationDenied: 'Location access failed. Allow location access in your browser.', distance: 'away', noCoordinates: 'There are no coordinates for this category yet.' },
+    favorites: { title: 'Saved places & trip plan', subtitle: 'Save places you like and build a quick day plan.', empty: 'No saved places yet', emptyHint: 'Tap ❤️ on any place to start building your route.', ready: 'Saved', show: 'Show favorites', clear: 'Clear', planTitle: 'Quick route', stepLabel: 'Step', synced: 'Synced with Telegram' },
+    reviews: { button: 'Leave a review', title: 'Your review', placeholder: 'What did you like or what could improve?', send: 'Save review', saved: 'Review saved on this device', rating: 'Rating' },
     mustVisit: { title: 'Must visit', subtitle: 'Top Tashkent spots for shopping, sightseeing and experiences.' },
     routes: { title: 'Routes', subtitle: 'Ready-made day and evening options.' },
     download: { pre: 'Soon on your phone', title: 'Open the app and get a route that makes your trip easier and brighter.', text: 'We are building the product for those who want to see more without wasting time on chaotic search.' },
@@ -688,7 +690,55 @@ const routeCards = [
       { ru: 'Панорамный вид с телебашни', en: 'Panoramic view from the TV tower', uz: 'Teleminoradan panoramali manzara', zh: '电视塔全景鸟瞰' },
     ],
   },
+  {
+    id: 'family',
+    title: { ru: 'Семейный маршрут', en: 'Family route', uz: 'Oilaviy yo‘nalish', zh: '家庭路线' },
+    subtitle: { ru: 'Спокойный день с парком, зоопарком и ужином.', en: 'A relaxed day with a park, zoo and dinner.', uz: 'Bog‘, hayvonot bog‘i va kechki ovqat bilan sokin kun.', zh: '公园、动物园和晚餐的轻松一天。' },
+    items: [
+      { ru: 'Утро: прогулка в Ботаническом саду', en: 'Morning: walk in the Botanical Garden', uz: 'Ertalab: Botanika bog‘ida sayr', zh: '早晨：植物园散步' },
+      { ru: 'День: Ташкентский зоопарк', en: 'Day: Tashkent Zoo', uz: 'Kunduzi: Toshkent hayvonot bog‘i', zh: '白天：塔什干动物园' },
+      { ru: 'Вечер: ужин в Tashkent City', en: 'Evening: dinner at Tashkent City', uz: 'Kechqurun: Tashkent City’da kechki ovqat', zh: '傍晚：在 Tashkent City 晚餐' },
+    ],
+  },
+  {
+    id: 'budget',
+    title: { ru: 'Бюджетный маршрут', en: 'Budget route', uz: 'Tejamkor yo‘nalish', zh: '经济路线' },
+    subtitle: { ru: 'Больше впечатлений без лишних расходов.', en: 'More experiences without extra spending.', uz: 'Ortiqcha xarajatsiz ko‘proq taassurot.', zh: '花费更少，体验更多。' },
+    items: [
+      { ru: 'Завтрак: рынок Чорсу и горячая лепёшка', en: 'Breakfast: Chorsu Market and fresh flatbread', uz: 'Nonushta: Chorsu bozori va issiq non', zh: '早餐：楚苏集市与热馕' },
+      { ru: 'День: бесплатная прогулка по центру и метро', en: 'Day: free city-center walk and metro ride', uz: 'Kunduzi: markaz bo‘ylab bepul sayr va metro', zh: '白天：市中心免费漫步与地铁' },
+      { ru: 'Вечер: недорогой плов и парк', en: 'Evening: affordable plov and a park', uz: 'Kechqurun: hamyonbop palov va park', zh: '傍晚：平价抓饭与公园' },
+    ],
+  },
 ];
+
+const PLACE_COORDINATES = {
+  'market-1': [41.3268, 69.2287],
+  'mall-1': [41.3145, 69.2458],
+  'magic-1': [41.3054, 69.2367],
+  'tower-1': [41.3383, 69.3341],
+  'besh-qozon-1': [41.3493, 69.2875],
+  'park-eco': [41.3388, 69.3188],
+  'park-central': [41.326, 69.292],
+  'park-botanical': [41.353, 69.327],
+  'zoo-1': [41.3447, 69.3379],
+  'hotel-1': [41.3117, 69.2793],
+  'hotel-2': [41.3113, 69.2841],
+  'coffee-safiya': [41.311, 69.279],
+  'trc-1': [41.3145, 69.2458],
+  'sight-2': [41.311, 69.279],
+  'sight-3': [41.326, 69.292],
+};
+
+function distanceInKm(from, to) {
+  const earthRadius = 6371;
+  const latDelta = (to[0] - from.lat) * Math.PI / 180;
+  const lonDelta = (to[1] - from.lng) * Math.PI / 180;
+  const lat1 = from.lat * Math.PI / 180;
+  const lat2 = to[0] * Math.PI / 180;
+  const a = Math.sin(latDelta / 2) ** 2 + Math.sin(lonDelta / 2) ** 2 * Math.cos(lat1) * Math.cos(lat2);
+  return earthRadius * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+}
 
 const MUST_EAT_LIST = [
   {
@@ -769,6 +819,7 @@ const TIME_OPTIONS = [
 
 const categoryFilters = [
   { key: 'all', label: { ru: 'Всё', en: 'All', uz: 'Barchasi', zh: '全部' } },
+  { key: 'nearby', label: { ru: '📍 Рядом', en: '📍 Nearby', uz: '📍 Yaqin', zh: '📍 附近' } },
   { key: 'favorites', label: { ru: '❤️ Избранное', en: '❤️ Favorites', uz: '❤️ Tanlanganlar', zh: '❤️ 收藏' } },
   { key: 'hotels', label: { ru: 'Отели', en: 'Hotels', uz: 'Mehmonxonalar', zh: '酒店' } },
   { key: 'coffee', label: { ru: 'Кофейни', en: 'Coffee shops', uz: 'Kofejarlar', zh: '咖啡馆' } },
@@ -1029,6 +1080,45 @@ export default function App() {
   const [selectedMetroStation, setSelectedMetroStation] = useState(FULL_METRO_STATIONS[6]); // Pakhtakor by default
 
   const [sharedPlaceId, setSharedPlaceId] = useState(null);
+  const [userLocation, setUserLocation] = useState(null);
+  const [locationStatus, setLocationStatus] = useState('idle');
+  const [reviews, setReviews] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('foreigner_reviews') || '{}');
+    } catch {
+      return {};
+    }
+  });
+  const [reviewPlaceId, setReviewPlaceId] = useState(null);
+  const [reviewScore, setReviewScore] = useState(5);
+  const [reviewText, setReviewText] = useState('');
+
+  useEffect(() => {
+    const telegram = window.Telegram?.WebApp;
+    if (!telegram) return undefined;
+
+    telegram.ready();
+    telegram.expand();
+    telegram.setHeaderColor?.(telegram.themeParams?.bg_color || '#07111f');
+    telegram.setBackgroundColor?.(telegram.themeParams?.bg_color || '#07111f');
+    document.documentElement.classList.add('telegram-web-app');
+
+    const applyTheme = () => {
+      const theme = telegram.themeParams || {};
+      document.documentElement.style.setProperty('--tg-bg-color', theme.bg_color || '#07111f');
+      document.documentElement.style.setProperty('--tg-text-color', theme.text_color || '#f6f7fb');
+      document.documentElement.style.setProperty('--tg-hint-color', theme.hint_color || '#abc0d7');
+      document.documentElement.style.setProperty('--tg-link-color', theme.link_color || '#5bd1ff');
+    };
+
+    applyTheme();
+    telegram.onEvent?.('themeChanged', applyTheme);
+
+    return () => {
+      telegram.offEvent?.('themeChanged', applyTheme);
+      document.documentElement.classList.remove('telegram-web-app');
+    };
+  }, []);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -1044,6 +1134,22 @@ export default function App() {
       }, 400);
     }
   }, []);
+
+  useEffect(() => {
+    const telegram = window.Telegram?.WebApp;
+    if (!telegram || !sharedPlaceId) return undefined;
+
+    telegram.BackButton.show();
+    const goBack = () => {
+      window.history.back();
+    };
+    telegram.BackButton.onClick(goBack);
+
+    return () => {
+      telegram.BackButton.offClick(goBack);
+      telegram.BackButton.hide();
+    };
+  }, [sharedPlaceId]);
 
   const [favorites, setFavorites] = useState(() => {
     try {
@@ -1062,6 +1168,8 @@ export default function App() {
       } catch (e) {
         console.error('Failed to save favorites', e);
       }
+      const cloudStorage = window.Telegram?.WebApp?.CloudStorage;
+      cloudStorage?.setItem('favorites', JSON.stringify(updated), () => {});
       return updated;
     });
   };
@@ -1072,6 +1180,57 @@ export default function App() {
       localStorage.removeItem('foreigner_favorites');
     } catch (e) {
       console.error('Failed to clear favorites', e);
+    }
+    window.Telegram?.WebApp?.CloudStorage?.removeItem('favorites', () => {});
+  };
+
+  useEffect(() => {
+    const cloudStorage = window.Telegram?.WebApp?.CloudStorage;
+    if (!cloudStorage) return undefined;
+
+    cloudStorage.getItem('favorites', (error, value) => {
+      if (error || !value) return;
+      try {
+        const cloudFavorites = JSON.parse(value);
+        if (Array.isArray(cloudFavorites)) setFavorites(cloudFavorites);
+      } catch (cloudError) {
+        console.warn('Failed to read Telegram favorites', cloudError);
+      }
+    });
+    return undefined;
+  }, []);
+
+  const requestLocation = () => {
+    if (!navigator.geolocation) {
+      setLocationStatus('denied');
+      return;
+    }
+
+    setLocationStatus('loading');
+    navigator.geolocation.getCurrentPosition(
+      ({ coords }) => {
+        setUserLocation({ lat: coords.latitude, lng: coords.longitude });
+        setLocationStatus('ready');
+        setActiveCategory('nearby');
+      },
+      () => setLocationStatus('denied'),
+      { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 },
+    );
+  };
+
+  const saveReview = (placeId) => {
+    if (!reviewText.trim()) return;
+    const updated = {
+      ...reviews,
+      [placeId]: { score: reviewScore, text: reviewText.trim(), createdAt: new Date().toISOString() },
+    };
+    setReviews(updated);
+    setReviewPlaceId(null);
+    setReviewText('');
+    try {
+      localStorage.setItem('foreigner_reviews', JSON.stringify(updated));
+    } catch (error) {
+      console.warn('Failed to save review', error);
     }
   };
 
@@ -1158,9 +1317,18 @@ export default function App() {
       return placesData.filter((place) => favorites.includes(place.id) && matchesQuery(place));
     }
 
+    if (activeCategory === 'nearby') {
+      if (!userLocation) return [];
+      return placesData
+        .filter((place) => PLACE_COORDINATES[place.id] && matchesQuery(place))
+        .map((place) => ({ ...place, distance: distanceInKm(userLocation, PLACE_COORDINATES[place.id]) }))
+        .sort((a, b) => a.distance - b.distance)
+        .slice(0, 12);
+    }
+
     const types = categoryGroups[activeCategory] || categoryGroups.all;
     return placesData.filter((place) => types.includes(place.type) && matchesQuery(place));
-  }, [activeCategory, favorites, searchQuery]);
+  }, [activeCategory, favorites, searchQuery, userLocation]);
 
   const favoritePlaces = useMemo(() => {
     return placesData.filter((place) => favorites.includes(place.id));
@@ -1773,6 +1941,20 @@ export default function App() {
             )}
           </div>
 
+          <div className="nearby-toolbar" role="status">
+            <div>
+              <strong>{t('places.nearby')}</strong>
+              <span>
+                {locationStatus === 'ready' && userLocation
+                  ? (language === 'en' ? 'Location found. Showing the closest places.' : 'Геопозиция найдена. Показываем ближайшие места.')
+                  : locationStatus === 'denied' ? t('places.locationDenied') : (language === 'en' ? 'Allow location to find useful places around you.' : 'Разреши геолокацию, чтобы найти полезные места рядом.')}
+              </span>
+            </div>
+            <button type="button" className="btn btn-primary small" onClick={requestLocation} disabled={locationStatus === 'loading'}>
+              {locationStatus === 'loading' ? t('places.locating') : `📍 ${t('places.locate')}`}
+            </button>
+          </div>
+
           <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', marginBottom: '16px' }}>
             <input type="text"
               value={searchQuery}
@@ -1812,6 +1994,7 @@ export default function App() {
               filteredPlaces.map((place) => {
                 const isFav = favorites.includes(place.id);
                 const openNow = isOpenNow(place.opening_hours);
+                const savedReview = reviews[place.id];
                 return (
                   <article key={place.id} id={`place-${place.id}`} className="place-card" style={{ position: 'relative', ...(place.id === sharedPlaceId ? { outline: '3px solid #fbbf24', boxShadow: '0 0 0 6px rgba(251,191,36,0.25)' } : {}) }}>
                     <button type="button"
@@ -1838,7 +2021,7 @@ export default function App() {
                       )}
                     </div>
                     <h4>{getPlaceField(place, 'name', language)}</h4>
-                    <p className="muted">{(place.average_check || place.price_level) ? `${place.average_check || place.price_level} · ` : ''}⭐ {place.rating}</p>
+                    <p className="muted">{(place.average_check || place.price_level) ? `${place.average_check || place.price_level} · ` : ''}⭐ {place.rating}{place.distance ? ` · 📍 ${place.distance.toFixed(1)} ${language === 'en' ? 'km' : 'км'}` : ''}</p>
                     <p>{getPlaceField(place, 'description', language)}</p>
                     <p className="address"><strong>{t('places.location')}:</strong> {getPlaceField(place, 'address', language)}</p>
                     {place.opening_hours && (
@@ -1863,6 +2046,23 @@ export default function App() {
                     >
                       🔗 Share
                     </button>
+                    {savedReview && (
+                      <div className="review-note">⭐ {savedReview.score}/5 · {savedReview.text}</div>
+                    )}
+                    {reviewPlaceId === place.id ? (
+                      <div className="review-form">
+                        <strong>{t('reviews.title')}</strong>
+                        <div className="review-stars" aria-label={t('reviews.rating')}>
+                          {[1, 2, 3, 4, 5].map((score) => (
+                            <button key={score} type="button" className={score <= reviewScore ? 'selected' : ''} onClick={() => setReviewScore(score)}>★</button>
+                          ))}
+                        </div>
+                        <textarea value={reviewText} onChange={(event) => setReviewText(event.target.value)} placeholder={t('reviews.placeholder')} rows="3" />
+                        <button type="button" className="btn btn-primary small" onClick={() => saveReview(place.id)}>{t('reviews.send')}</button>
+                      </div>
+                    ) : (
+                      <button type="button" className="btn btn-secondary small review-trigger" onClick={() => { setReviewPlaceId(place.id); setReviewScore(5); }}>{t('reviews.button')}</button>
+                    )}
                   </article>
                 );
               })

@@ -1,0 +1,9 @@
+{
+  "short_name": "Foreigner.uz",
+  "name": "Foreigner.uz — Tashkent Tourist Guide",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#07111f",
+  "background_color": "#07111f",
+  "icons": []
+}
