@@ -1,4 +1,4 @@
-const CACHE_NAME = 'foreigner-uz-shell-v1';
+const CACHE_NAME = 'foreigner-uz-shell-v2';
 const APP_SHELL = ['/', '/index.html', '/manifest.json'];
 
 self.addEventListener('install', (event) => {
@@ -17,6 +17,14 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET' || !event.request.url.startsWith(self.location.origin)) return;
+
+  // Страницы и /api берём сначала из сети, чтобы после деплоя сразу была новая версия.
+  if (event.request.mode === 'navigate' || new URL(event.request.url).pathname.startsWith('/api/')) {
+    event.respondWith(
+      fetch(event.request).catch(() => caches.match(event.request).then((c) => c || caches.match('/index.html'))),
+    );
+    return;
+  }
 
   event.respondWith(
     caches.match(event.request).then((cached) => cached || fetch(event.request).then((response) => {

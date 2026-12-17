@@ -887,7 +887,7 @@ const typeLabels = {
 // ПОЛНЫЙ СПИСОК ВСЕХ СТАНЦИЙ (ВКЛЮЧАЯ ПОЛНУЮ КОЛЬЦЕВУЮ ЛИНИЮ 1-14)
 const FULL_METRO_STATIONS = [
   // 🔴 ЧИЛАНЗАРСКАЯ ЛИНИЯ
-  { id: 'olmazor', name: { ru: 'Олмазор', en: 'Olmazor', uz: 'Olmazor', zh: 'Olmazor' }, line: { ru: '🔴 Чиланзарская', en: '🔴 Chilanzar Line', uz: '🔴 Chilonzor yo‘nalishi', zh: '🔴 奇兰зар线' }, x: 150, y: 360, isInterchange: true, info: { ru: '🔄 Пересадка на Кольцевую надземную линию (Кипчак / 12-Бекат).', en: '🔄 Transfer to Circle Line.', uz: '🔄 Yerusti Halqa yo‘nalishiga o‘tish.', zh: '🔄 换乘高架环线。' } },
+  { id: 'olmazor', name: { ru: 'Олмазор', en: 'Olmazor', uz: 'Olmazor', zh: 'Olmazor' }, line: { ru: '🔴 Чиланзарская', en: '🔴 Chilanzar Line', uz: '🔴 Chilonzor yo‘nalishi', zh: '🔴 奇兰зар线' }, x: 150, y: 360, isInterchange: true, info: { ru: '🔄 Пересадка на Кольцевую надземную линию (12-Бекат).', en: '🔄 Transfer to Circle Line.', uz: '🔄 Yerusti Halqa yo‘nalishiga o‘tish.', zh: '🔄 换乘高架环线。' } },
   { id: 'chilonzor', name: { ru: 'Чиланзар', en: 'Chilanzar', uz: 'Chilonzor', zh: 'Chilanzar' }, line: { ru: '🔴 Чиланзарская', en: '🔴 Chilanzar Line', uz: '🔴 Chilonzor yo‘nalishi', zh: '🔴 奇兰зар线' }, x: 190, y: 330, isInterchange: false, info: { ru: 'Торговые ряды, жилой массив.', en: 'Shopping rows and residential area.', uz: 'Savdo qatorlari va turar-joy massivi.', zh: '商业街与住宅区。' } },
   { id: 'mirzo_ulugbek', name: { ru: 'Мирзо Улугбек', en: 'Mirzo Ulugbek', uz: 'Mirzo Ulug‘bek', zh: 'Mirzo Ulugbek' }, line: { ru: '🔴 Чиланзарская', en: '🔴 Chilanzar Line', uz: '🔴 Chilonzor yo‘nalishi', zh: '🔴 奇兰зар线' }, x: 230, y: 300, isInterchange: false, info: { ru: 'Стадион Бунёдкор, Парк Гафура Гуляма.', en: 'Bunyodkor Stadium, Gafur Gulyam Park.', uz: 'Bunyodkor stadioni, G‘afur G‘ulom bog‘i.', zh: '本尤德科体育场。' } },
   { id: 'novza', name: { ru: 'Новза', en: 'Novza', uz: 'Novza', zh: 'Novza' }, line: { ru: '🔴 Чиланзарская', en: '🔴 Chilanzar Line', uz: '🔴 Chilonzor yo‘nalishi', zh: '🔴 奇兰зар线' }, x: 270, y: 270, isInterchange: false, info: { ru: 'Мечеть Новза и торговые центры.', en: 'Novza Mosque and shopping malls.', uz: 'Novza masjidi.', zh: '诺夫扎清真寺。' } },
@@ -933,9 +933,9 @@ const FULL_METRO_STATIONS = [
   { id: 'b9', name: { ru: '9-Бекат (Кипчак)', en: 'Station 9 (Qipchoq)', uz: '9-Bekat (Qipchoq)', zh: '9站 (Qipchoq)' }, line: { ru: '🩵 Кольцевая (Наземная)', en: '🩵 Circle Line', uz: '🩵 Halqa yo‘nalishi', zh: '🩵 高架环线' }, x: 380, y: 450, isInterchange: false, info: { ru: 'Массив Сергели.', en: 'Sergeli area.', uz: 'Sergeli massivi.', zh: '塞尔格利区。' } },
   { id: 'b10', name: { ru: '10-Бекат (Чоштепа)', en: 'Station 10 (Choshtepa)', uz: '10-Bekat (Choshtepa)', zh: '10站 (Choshtepa)' }, line: { ru: '🩵 Кольцевая (Наземная)', en: '🩵 Circle Line', uz: '🩵 Halqa yo‘nalishi', zh: '🩵 高架环线' }, x: 310, y: 440, isInterchange: false, info: { ru: 'Чоштепа.', en: 'Choshtepa.', uz: 'Choshtepa.', zh: '乔什特帕。' } },
   { id: 'b11', name: { ru: '11-Бекат (Сергели)', en: 'Station 11 (Sergeli)', uz: '11-Bekat (Sergeli)', zh: '11站 (Sergeli)' }, line: { ru: '🩵 Кольцевая (Наземная)', en: '🩵 Circle Line', uz: '🩵 Halqa yo‘nalishi', zh: '🩵 高架环线' }, x: 240, y: 420, isInterchange: false, info: { ru: 'Центр Сергели.', en: 'Sergeli center.', uz: 'Sergeli markazi.', zh: '塞尔格利中心。' } },
-  { id: 'b12', name: { ru: '12-Бекат (Кипчак)', en: 'Station 12 (Kipchak)', uz: '12-Bekat (Qipchoq)', zh: '12站 (Kipchak)' }, line: { ru: '🩵 Кольцевая (Наземная)', en: '🩵 Circle Line', uz: '🩵 Halqa yo‘nalishi', zh: '🩵 高架环线' }, x: 180, y: 390, isInterchange: true, info: { ru: '🔄 Пересадка на красную линию (станция Олмазор).', en: '🔄 Transfer to Red Line (Olmazor).', uz: '🔄 Qizil yo‘nalishga O‘TISH (Olmazor).', zh: '🔄 换乘红线 (Olmazor)。' } },
+  { id: 'b12', name: { ru: '12-Бекат', en: 'Station 12', uz: '12-Bekat', zh: '12站' }, line: { ru: '🩵 Кольцевая (Наземная)', en: '🩵 Circle Line', uz: '🩵 Halqa yo‘nalishi', zh: '🩵 高架环线' }, x: 180, y: 390, isInterchange: true, info: { ru: '🔄 Пересадка на красную линию (станция Олмазор).', en: '🔄 Transfer to Red Line (Olmazor).', uz: '🔄 Qizil yo‘nalishga O‘TISH (Olmazor).', zh: '🔄 换乘红线 (Olmazor)。' } },
   { id: 'b13', name: { ru: '13-Бекат (Курувчилар)', en: 'Station 13 (Kuruvchilar)', uz: '13-Bekat (Quruvchilar)', zh: '13站 (Kuruvchilar)' }, line: { ru: '🩵 Кольцевая (Наземная)', en: '🩵 Circle Line', uz: '🩵 Halqa yo‘nalishi', zh: '🩵 高架环线' }, x: 120, y: 360, isInterchange: false, info: { ru: 'Массив Курувчилар.', en: 'Kuruvchilar district.', uz: 'Quruvchilar massivi.', zh: '建筑者社区。' } },
-  { id: 'b14', name: { ru: '14-Бекат (Кипчак)', en: 'Station 14 (Chinor)', uz: '14-Bekat (Chinor)', zh: '14站 (Chinor)' }, line: { ru: '🩵 Кольцевая (Наземная)', en: '🩵 Circle Line', uz: '🩵 Halqa yo‘nalishi', zh: '🩵 高架环线' }, x: 70, y: 330, isInterchange: false, info: { ru: 'Конечная станция Кольцевой линии.', en: 'Terminus of Circle Line.', uz: 'Halqa yo‘nalishining oxirgi bekati.', zh: '高架环线终点站。' } }
+  { id: 'b14', name: { ru: '14-Бекат (Чинор)', en: 'Station 14 (Chinor)', uz: '14-Bekat (Chinor)', zh: '14站 (Chinor)' }, line: { ru: '🩵 Кольцевая (Наземная)', en: '🩵 Circle Line', uz: '🩵 Halqa yo‘nalishi', zh: '🩵 高架环线' }, x: 70, y: 330, isInterchange: false, info: { ru: 'Конечная станция Кольцевой линии.', en: 'Terminus of Circle Line.', uz: 'Halqa yo‘nalishining oxirgi bekati.', zh: '高架环线终点站。' } }
 ];
 
 function formatRate(value, language) {
@@ -992,6 +992,39 @@ function yandexTaxiUrl(place, language) {
 }
 
 // НАДЕЖНАЯ ОЗВУЧКА ЧЕРЕЗ GOOGLE TTS (Без искажения букв)
+// Фото и видео места. В data/places.json у места можно указать:
+//   "media": [{ "type": "image", "src": "/places/lotte-1.jpg" }, { "type": "video", "src": "/places/lotte.mp4" }]
+// Сами файлы кладутся в папку public/places/.
+function PlaceMedia({ media, name }) {
+  const [index, setIndex] = useState(0);
+  if (!Array.isArray(media) || media.length === 0) return null;
+  const item = media[Math.min(index, media.length - 1)];
+  const go = (step) => setIndex((i) => (i + step + media.length) % media.length);
+  const arrow = { position: 'absolute', top: '50%', transform: 'translateY(-50%)', background: 'rgba(0,0,0,0.55)', color: '#fff', border: 'none', borderRadius: '50%', width: '30px', height: '30px', cursor: 'pointer', fontSize: '1rem' };
+  return (
+    <div style={{ position: 'relative', margin: '-4px -4px 14px', borderRadius: '14px', overflow: 'hidden', aspectRatio: '16 / 10', background: '#0b1626' }}>
+      {item.type === 'video' ? (
+        <video key={item.src} src={item.src} poster={item.poster} muted autoPlay loop playsInline controls
+          style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+      ) : (
+        <img key={item.src} src={item.src} alt={item.alt || name} loading="lazy"
+          style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+      )}
+      {media.length > 1 && (
+        <>
+          <button type="button" aria-label="prev" onClick={() => go(-1)} style={{ ...arrow, left: '8px' }}>‹</button>
+          <button type="button" aria-label="next" onClick={() => go(1)} style={{ ...arrow, right: '8px' }}>›</button>
+          <div style={{ position: 'absolute', bottom: '8px', left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: '5px' }}>
+            {media.map((m, i) => (
+              <span key={m.src} style={{ width: '6px', height: '6px', borderRadius: '50%', background: i === index ? '#fff' : 'rgba(255,255,255,0.45)' }} />
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
 // WMO weather code → эмодзи (см. таблицу open-meteo.com/en/docs)
 function weatherIcon(code) {
   if (code === 0) return '☀️';
@@ -1072,6 +1105,7 @@ export default function App() {
   const [rateError, setRateError] = useState(false);
 
   const [weatherData, setWeatherData] = useState(null);
+  const [weatherError, setWeatherError] = useState(false);
 
   const [calcAmount, setCalcAmount] = useState(100);
   const [calcFrom, setCalcFrom] = useState('USD');
@@ -1327,7 +1361,10 @@ export default function App() {
     }
 
     const types = categoryGroups[activeCategory] || categoryGroups.all;
-    return placesData.filter((place) => types.includes(place.type) && matchesQuery(place));
+    // Партнёры (sponsored: true в data/places.json) показываются первыми.
+    return placesData
+      .filter((place) => types.includes(place.type) && matchesQuery(place))
+      .sort((a, b) => (b.sponsored ? 1 : 0) - (a.sponsored ? 1 : 0));
   }, [activeCategory, favorites, searchQuery, userLocation]);
 
   const favoritePlaces = useMemo(() => {
@@ -1372,28 +1409,42 @@ export default function App() {
   }, [favoritePlaces, timeLabels]);
 
   const fetchWeather = async () => {
+    setWeatherError(false);
     try {
-      const res = await fetch('https://api.open-meteo.com/v1/forecast?latitude=41.2995&longitude=69.2401&current=temperature_2m,wind_speed_10m,relative_humidity_2m,weather_code&timezone=Asia%2FTashkent');
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 10000);
+      const res = await fetch('https://api.open-meteo.com/v1/forecast?latitude=41.2995&longitude=69.2401&current=temperature_2m,wind_speed_10m,relative_humidity_2m,weather_code&timezone=Asia%2FTashkent', { signal: controller.signal });
+      clearTimeout(timer);
+      if (!res.ok) throw new Error('weather ' + res.status);
       const data = await res.json();
-      if (data?.current) {
-        setWeatherData({
-          temp: Math.round(data.current.temperature_2m),
-          wind: Math.round(data.current.wind_speed_10m),
-          humidity: Math.round(data.current.relative_humidity_2m),
-          code: data.current.weather_code,
-        });
-      }
+      if (!data?.current) throw new Error('no current weather');
+      setWeatherData({
+        temp: Math.round(data.current.temperature_2m),
+        wind: Math.round(data.current.wind_speed_10m),
+        humidity: Math.round(data.current.relative_humidity_2m),
+        code: data.current.weather_code,
+      });
     } catch (e) {
       console.warn('Weather fetch error', e);
+      setWeatherError(true);
     }
   };
 
   const fetchRates = async () => {
     setRateError(false);
     try {
-      const response = await fetch('https://cbu.uz/ru/arkhiv-kursov-valyut/json/');
-      if (!response.ok) throw new Error('CBU response error');
-      const data = await response.json();
+      let data;
+      try {
+        const response = await fetch('/api/rates');
+        if (!response.ok) throw new Error('proxy error');
+        data = await response.json();
+      } catch {
+        const response = await fetch('https://cbu.uz/ru/arkhiv-kursov-valyut/json/');
+        if (!response.ok) throw new Error('CBU response error');
+        data = await response.json();
+      }
+      if (!Array.isArray(data)) throw new Error('bad data');
+      const perUnit = (item) => parseFloat(item.Rate) / (parseFloat(item.Nominal) || 1);
 
       const usd = data.find((item) => item.Ccy === 'USD');
       const eur = data.find((item) => item.Ccy === 'EUR');
@@ -1401,13 +1452,14 @@ export default function App() {
       const cny = data.find((item) => item.Ccy === 'CNY');
 
       if (usd && eur) {
-        setUsdRate(parseFloat(usd.Rate));
-        setEurRate(parseFloat(eur.Rate));
-        if (rub) setRubRate(parseFloat(rub.Rate));
-        if (cny) setCnyRate(parseFloat(cny.Rate));
+        setUsdRate(perUnit(usd));
+        setEurRate(perUnit(eur));
+        if (rub) setRubRate(perUnit(rub));
+        if (cny) setCnyRate(perUnit(cny));
         setRateUpdated(usd.Date || new Date().toLocaleDateString());
         return;
       }
+      throw new Error('no USD/EUR');
     } catch (e) {
       console.warn('Не удалось загрузить с ЦБ РУз', e);
       setRateError(true);
@@ -1540,7 +1592,16 @@ export default function App() {
                   <div>💧 {weatherData.humidity}%</div>
                 </div>
               ) : (
-                <p style={{ fontSize: '0.85rem', color: '#aaa', margin: '8px 0 0' }}>{t('weather.loading')}</p>
+                weatherError ? (
+                  <p style={{ fontSize: '0.85rem', color: '#aaa', margin: '8px 0 0' }}>
+                    {language === 'ru' ? 'Погода сейчас недоступна.' : 'Weather is unavailable right now.'}{' '}
+                    <button type="button" onClick={fetchWeather} style={{ background: 'none', border: 'none', color: '#fbbf24', cursor: 'pointer', padding: 0 }}>
+                      {language === 'ru' ? 'Обновить' : 'Retry'}
+                    </button>
+                  </p>
+                ) : (
+                  <p style={{ fontSize: '0.85rem', color: '#aaa', margin: '8px 0 0' }}>{t('weather.loading')}</p>
+                )
               )}
             </div>
 
@@ -2006,8 +2067,15 @@ export default function App() {
                       {isFav ? '❤️' : '🤍'}
                     </button>
 
+                    <PlaceMedia media={place.media} name={getPlaceField(place, 'name', language)} />
+
                     <div style={{ display: 'flex', gap: '8px', alignItems: 'center', flexWrap: 'wrap' }}>
                       <span className="badge">{getTypeLabel(place, language)}</span>
+                      {place.sponsored && (
+                        <span style={{ fontSize: '0.72rem', fontWeight: 'bold', padding: '3px 9px', borderRadius: '999px', background: 'rgba(251,191,36,0.18)', color: '#fbbf24' }}>
+                          {language === 'en' ? '★ Partner' : language === 'uz' ? '★ Hamkor' : language === 'zh' ? '★ 合作伙伴' : '★ Партнёр'}
+                        </span>
+                      )}
                       {openNow !== null && (
                         <span style={{
                           fontSize: '0.72rem', fontWeight: 'bold', padding: '3px 9px', borderRadius: '999px',
